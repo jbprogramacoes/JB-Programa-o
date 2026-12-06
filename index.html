@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JB Programação | Desenvolvimento Web & Soluções Digitais</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <a href="#" class="logo">&lt;JB <span>Programação /&gt;</span></a>
+            
+            <!-- Botão Hambúrguer para Mobile -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+                ☰
+            </button>
+
+            <nav id="navMenu">
+                <ul>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#portfolio">Portfólio</a></li>
+                    <li><a href="#contato" class="nav-cta">Solicitar Orçamento</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero / Sobre -->
+       <section id="sobre" class="hero container">
+    <span class="badge">Disponível para novos projetos</span>
+    <h1>Transformando ideias em <span class="highlight">código de alta performance.</span></h1>
+    <div class="hero-video-wrapper">...</div>
+    
+    <!-- Vídeo inserido logo abaixo do título -->
+    <div class="hero-video-wrapper">
+        <video autoplay loop muted playsinline>
+            <source src="video-programacao.mp4" type="video/mp4">
+            Seu navegador não suporta a exibição de vídeos.
+        </video>
+    </div>
+
+    <p>Olá! Sou o profissional por trás da <strong>JB Programação</strong>. Desenvolvo sites modernos, sistemas sob medida e automações para impulsionar o seu negócio na internet.</p>
+    <div class="hero-buttons">
+        <a href="#contato" class="btn-primary">Falar Comigo</a>
+        <a href="#portfolio" class="btn-secondary">Ver Projetos</a>
+    </div>
+</section>
+
+
+        <!-- Serviços -->
+        <section id="servicos" class="services container">
+            <h2>O que eu faço</h2>
+            <div class="grid">
+                <div class="card">
+                    <div class="icon">💻</div>
+                    <h3>Sites & Landing Pages</h3>
+                    <p>Criação de páginas rápidas, responsivas e otimizadas para converter visitantes em clientes.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">⚙</div>
+                    <h3>Sistemas Web</h3>
+                    <p>Desenvolvimento de plataformas completas, painéis administrativos e integração com APIs.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🚀</div>
+                    <h3>Manutenção & Otimização</h3>
+                    <p>Melhoria de velocidade, correção de bugs e atualização de sistemas já existentes.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nova Seção: Como Trabalho / Diferenciais -->
+        <section class="process container">
+            <h2>Como funciona o desenvolvimento</h2>
+            <div class="grid">
+                <div class="card">
+                    <span class="tech-tag">01. Planejamento</span>
+                    <h3>Entendimento do Negócio</h3>
+                    <p>Alinhamento de objetivos, público-alvo e definição das funcionalidades essenciais.</p>
+                </div>
+                <div class="card">
+                    <span class="tech-tag">02. Execução</span>
+                    <h3>Código Limpo e Responsivo</h3>
+                    <p>Desenvolvimento focado em velocidade, segurança e adaptação para qualquer tela.</p>
+                </div>
+                <div class="card">
+                    <span class="tech-tag">03. Entrega</span>
+                    <h3>Publicação e Suporte</h3>
+                    <p>Colocação do projeto no ar com acompanhamento para garantir total estabilidade.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfólio -->
+        <section id="portfolio" class="portfolio container">
+            <h2>Projetos em Destaque</h2>
+            <div class="grid">
+                <div class="project-card">
+                    <div class="project-info">
+                        <span class="tech-tag">HTML • CSS • JS</span>
+                        <h3>Sistema de Agendamento</h3>
+                        <p>Aplicação web para gestão de horários de clientes com interface intuitiva e responsiva.</p>
+                        <a href="#contato" class="link-arrow">Solicitar demonstração →</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-info">
+                        <span class="tech-tag">Back-End • API</span>
+                        <h3>Dashboard Financeiro</h3>
+                        <p>Painel de controle para acompanhamento de métricas, receitas e relatórios em tempo real.</p>
+                        <a href="#contato" class="link-arrow">Solicitar demonstração →</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-info">
+                        <span class="tech-tag">E-commerce</span>
+                        <h3>Catálogo Digital Interativo</h3>
+                        <p>Vitrine virtual integrada diretamente com pedidos via WhatsApp para pequenos negócios.</p>
+                        <a href="#contato" class="link-arrow">Solicitar demonstração →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato -->
+        <section id="contato" class="contact container">
+            <div class="contact-box" style="margin: 0 auto;">
+                <h2>Vamos tirar seu projeto do papel?</h2>
+                <p>Preencha os dados abaixo para iniciar uma conversa diretamente no meu WhatsApp.</p>
+                <form id="contactForm">
+                    <div class="input-group">
+                        <input type="text" id="nome" placeholder="Seu nome" required>
+                        <input type="email" id="email" placeholder="Seu e-mail" required>
+                    </div>
+                    <textarea id="mensagem" rows="4" placeholder="Descreva sua ideia ou necessidade..." required></textarea>
+                    <button type="submit" class="btn-primary btn-full">Enviar pelo WhatsApp</button>
+                </form>
+                <p id="formFeedback" class="feedback-msg"></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>© 2026 <strong>JB Programação</strong>. Todos os direitos reservados.</p>
+            <div class="social-links">
+                <a href="https://github.com" target="_blank">GitHub</a>
+                <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+                <a href="https://wa.me" target="_blank">WhatsApp</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

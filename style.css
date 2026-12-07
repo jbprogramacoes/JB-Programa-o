@@ -385,4 +385,6 @@ footer {
     display: block;
     object-fit: cover;
 }
-.hero-video-wrapper
+.hero-video-wrapper video::-webkit-media-controls {
+    display: none !important;
+}
